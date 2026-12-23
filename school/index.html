@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <title>Бесплатная диагностика «IT-компас»</title>
+  <link rel="icon" type="image/png" href="https://atlas.rebotica.ru/assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    (function (m, e, t, r, i, k, a) {
+      m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments) };
+      m[i].l = 1 * new Date();
+      for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+      k = e.createElement(t), a = e.getElementsByTagName(t)[0], k.async = 1, k.src = r, a.parentNode.insertBefore(k, a)
+    })(window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=115280779', 'ym');
+
+    ym(115280779, 'init', { ssr: true, webvisor: true, clickmap: true, ecommerce: "dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce: true, trackLinks: true });
+  </script>
+  <noscript>
+    <div><img src="https://mc.yandex.ru/watch/115280779" style="position:absolute; left:-9999px;" alt="" /></div>
+  </noscript>
+  <!-- /Yandex.Metrika counter -->
+  <style>
+    body {
+      margin: 0
+    }
+
+    * {
+      -webkit-tap-highlight-color: transparent
+    }
+
+    @media (max-width:360px) {
+      .rb-wrap {
+        padding-left: 12px !important;
+        padding-right: 12px !important
+      }
+
+      .rb-head {
+        margin-left: -12px !important;
+        margin-right: -12px !important;
+        padding-left: 12px !important;
+        padding-right: 12px !important
+      }
+
+      .rb-card {
+        padding: 14px !important;
+        border-radius: 20px !important
+      }
+
+      .rb-grid5 {
+        gap: 6px !important
+      }
+    }
+
+    a {
+      color: #2F5BEA
+    }
+
+    a:hover {
+      color: #1E40C0
+    }
+
+    input:focus,
+    button:focus-visible {
+      outline: 3px solid #9FB3FF;
+      outline-offset: 1px
+    }
+  </style>
+
+</head>
+
+<body>
+  <template id="tpl">
+
+    <div style="min-height: 100vh; background: #DDE2F2; font-family: Inter, sans-serif; color: #10183A">
+      <div class="rb-wrap"
+        style="max-width: 480px; min-height: 100vh; margin: 0 auto; padding: 0 16px 40px; box-sizing: border-box; background: #F5F6FC; box-shadow: 0 0 40px rgba(16,24,58,0.08)">
+
+        <div class="rb-head"
+          style="margin: 0 -16px; padding: 12px 16px; background: #FFFFFF; border-bottom: 1px solid #E3E7F5; display: flex; align-items: center; justify-content: space-between; gap: 8px">
+          <div style="display: flex; align-items: center; gap: 8px">
+            <div
+              style="width: 28px; height: 28px; border-radius: 8px; background: #2F5BEA; display: flex; align-items: center; justify-content: center">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M15.5 8.5l-2 5-5 2 2-5z"></path>
+              </svg>
+            </div>
+            <div style="font-size: 14px; font-weight: 700; white-space: nowrap">Атлас возможностей</div>
+          </div>
+          <div
+            style="font-size: 13px; font-weight: 700; color: #2F5BEA; background: #EEF2FD; border-radius: 999px; padding: 5px 12px; white-space: nowrap">
+            2–10&nbsp;классы</div>
+        </div>
+
+        <sc-if value="{{showForm}}" hint-placeholder-val="{{ true }}">
+          <div style="display: flex; flex-direction: column; padding-top: 22px">
+            <h1
+              style="margin: 0; font-size: clamp(22px, 6.6vw, 26px); line-height: 1.18; letter-spacing: -0.01em; font-weight: 800">
+              Какие у&nbsp;ребенка способности и&nbsp;куда его направить?</h1>
+            <div style="margin-top: 10px; font-size: 16px; line-height: 1.45; color: #3A425E"><b>Диагностика <span
+                  style="white-space: nowrap"><span style="white-space: nowrap">«IT-компас»</span></span>
+                за&nbsp;60&nbsp;минут:</b> тестирование и&nbsp;практические задания с&nbsp;методистом. Родитель
+              участвует вместе с&nbsp;ребенком.</div>
+            <div
+              style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; font-weight: 600; color: #5A6488">
+              <span style="display: inline-flex; align-items: center; gap: 6px"><span
+                  style="width: 6px; height: 6px; border-radius: 3px; background: #2F5BEA"></span>Онлайн</span>
+              <span style="display: inline-flex; align-items: center; gap: 6px"><span
+                  style="width: 6px; height: 6px; border-radius: 3px; background: #2F5BEA"></span>Отчет
+                в&nbsp;PDF</span>
+              <span style="display: inline-flex; align-items: center; gap: 6px"><span
+                  style="width: 6px; height: 6px; border-radius: 3px; background: #2F5BEA"></span>Бесплатно</span>
+            </div>
+          </div>
+
+          <div id="form" class="rb-card"
+            style="margin-top: 18px; background: #FFFFFF; border-radius: 24px; padding: 20px; box-shadow: 0 12px 32px rgba(16,24,58,0.10); display: flex; flex-direction: column; gap: 16px">
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+              <div style="font-size: 14px; font-weight: 700; color: #5A6488">Запись за&nbsp;30&nbsp;секунд · шаг
+                {{stepNum}} из&nbsp;3</div>
+              <sc-if value="{{canBack}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{back}}"
+                  style="min-height: 44px; border: none; background: none; color: #2F5BEA; font-size: 15px; font-weight: 700; font-family: Inter, sans-serif; cursor: pointer; padding: 0 4px">Назад</button></sc-if>
+            </div>
+            <div style="height: 6px; border-radius: 3px; background: #EEF1FD">
+              <div style="{{barStyle}}"></div>
+            </div>
+
+            <sc-if value="{{isStep1}}" hint-placeholder-val="{{ true }}">
+              <div style="display: flex; flex-direction: column; gap: 12px">
+                <div style="font-size: 18px; font-weight: 800">В&nbsp;каком классе ребенок?</div>
+                <div class="rb-grid5" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px">
+                  <sc-for list="{{grades}}" as="g" hint-placeholder-count="9"><button type="button" onClick="{{g.pick}}"
+                      style="{{g.style}}">{{g.label}}</button></sc-for>
+                </div>
+                <sc-if value="{{showLetters}}" hint-placeholder-val="{{ false }}">
+                  <div style="font-size: 16px; font-weight: 700; margin-top: 4px">Буква класса</div>
+                  <div class="rb-grid5"
+                    style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px">
+                    <sc-for list="{{letters}}" as="l" hint-placeholder-count="10"><button type="button"
+                        onClick="{{l.pick}}" style="{{l.style}}">{{l.label}}</button></sc-for>
+                  </div>
+                  <sc-if value="{{isOtherLetter}}" hint-placeholder-val="{{ false }}">
+                    <label for="letter" style="font-size: 14px; font-weight: 700">Впишите букву</label>
+                    <input id="letter" type="text" maxlength="3" value="{{letterOther}}" onInput="{{onLetterOther}}"
+                      style="height: 50px; border: 2px solid #D9DEF5; border-radius: 12px; padding: 0 14px; font-size: 17px; font-family: Inter, sans-serif; text-transform: uppercase">
+                  </sc-if>
+                </sc-if>
+                <button type="button" onClick="{{next1}}" style="{{next1Style}}">Дальше</button>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{isStep2}}" hint-placeholder-val="{{ false }}">
+              <div style="display: flex; flex-direction: column; gap: 12px">
+                <div style="font-size: 18px; font-weight: 800">Когда удобно пройти диагностику?</div>
+                <sc-for list="{{days}}" as="d" hint-placeholder-count="3"><button type="button" onClick="{{d.pick}}"
+                    style="{{d.style}}">{{d.label}}<span
+                      style="display: block; font-size: 14px; font-weight: 500; color: #5A6488; margin-top: 2px">{{d.hint}}</span></button></sc-for>
+                <div style="font-size: 14px; line-height: 1.45; color: #5A6488">Куратор свяжется с&nbsp;вами в&nbsp;Max
+                  или&nbsp;по телефону и&nbsp;согласует точное время.</div>
+              </div>
+            </sc-if>
+
+            <sc-if value="{{isStep3}}" hint-placeholder-val="{{ false }}">
+              <div style="display: flex; flex-direction: column; gap: 12px">
+                <div style="font-size: 18px; font-weight: 800">Как к&nbsp;вам обращаться?</div>
+                <sc-if value="{{isOtherDay}}">
+                  <label for="other-date" style="font-size: 14px; font-weight: 700">Какая дата вам удобна?</label>
+                  <input id="other-date" type="date" value="{{otherDate}}" onChange="{{onOtherDate}}"
+                    style="height: 54px; border: 2px solid #D9DEF5; border-radius: 14px; padding: 0 16px; font-size: 17px; font-family: Inter, sans-serif; color: #10183A">
+                </sc-if>
+                <label for="parent" style="font-size: 14px; font-weight: 700">Имя и&nbsp;фамилия родителя</label>
+                <input id="parent" type="text" placeholder="Анна Смирнова" value="{{parent}}" onInput="{{onParent}}"
+                  style="height: 54px; border: 2px solid #D9DEF5; border-radius: 14px; padding: 0 16px; font-size: 17px; font-family: Inter, sans-serif; color: #10183A">
+                <label for="phone" style="font-size: 14px; font-weight: 700">Телефон</label>
+                <input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (999) 123-45-67"
+                  onBeforeInput="{{onPhoneBeforeInput}}" value="{{phone}}" onInput="{{onPhone}}"
+                  style="height: 54px; border: 2px solid #D9DEF5; border-radius: 14px; padding: 0 16px; font-size: 17px; font-family: Inter, sans-serif; color: #10183A">
+                <div style="font-size: 14px; font-weight: 700; margin-top: 4px">Как удобнее связаться?</div>
+                <div role="radiogroup" aria-label="Способ связи"
+                  style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px"><button type="button" role="radio"
+                    aria-checked="{{isCall}}" onClick="{{pickCall}}" style="{{callStyle}}"><span
+                      style="{{callDot}}"></span>Звонок</button><button type="button" role="radio"
+                    aria-checked="{{isMax}}" onClick="{{pickMax}}" style="{{maxStyle}}"><span
+                      style="{{maxDot}}"></span>В&nbsp;Max</button></div>
+
+                <div
+                  style="background: #F5F6FC; border-radius: 12px; padding: 10px 12px; font-size: 14px; line-height: 1.45; color: #3A425E">
+                  {{summary}}</div>
+                <sc-if value="{{hasError}}" hint-placeholder-val="{{ false }}">
+                  <div role="alert" style="color: #B0144A; font-size: 14px; font-weight: 600">{{error}}</div>
+                </sc-if>
+                <button type="button" onClick="{{submit}}" disabled="{{submitting}}"
+                  style="min-height: 58px; border: none; border-radius: 16px; background: #2F5BEA; color: #FFFFFF; font-size: 18px; font-weight: 800; font-family: Inter, sans-serif; cursor: pointer">{{submitLabel}}</button>
+                <div style="font-size: 12px; line-height: 1.5; color: #5A6488">Нажимая кнопку, вы соглашаетесь с <a
+                    href="https://rebotica.ru/privacypolicy">политикой конфиденциальности</a> и&nbsp;даете согласие на
+                  <a href="https://rebotica.ru/personal_data_agreement">обработку персональных данных</a>.
+                </div>
+              </div>
+            </sc-if>
+          </div>
+
+          <div
+            style="margin-top: 14px; display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: #FFFFFF; border-radius: 18px">
+            <div style="font-size: clamp(22px, 7vw, 26px); font-weight: 800; color: #2F5BEA; white-space: nowrap">27
+              700+</div>
+            <div style="font-size: 14px; line-height: 1.4; color: #3A425E">родителей из&nbsp;67&nbsp;регионов уже прошли
+              диагностику <span style="white-space: nowrap">«IT-компас»</span></div>
+          </div>
+
+          <h2 style="margin: 32px 0 12px; font-size: 22px; font-weight: 800">Диагностика для&nbsp;вас, если вы:</h2>
+          <div
+            style="background: #FFFFFF; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
+            <div style="display: flex; gap: 12px; align-items: flex-start">
+              <div
+                style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: #FFE3EC; display: flex; align-items: center; justify-content: center; margin-top: 1px">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F0326E" stroke-width="3"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+                </svg>
+              </div>
+              <div style="font-size: 16px; line-height: 1.45">Тревожитесь, что мир и&nbsp;профессии меняются <span
+                  style="white-space: nowrap">из-за</span> ИИ, а&nbsp;вы не&nbsp;понимаете, к&nbsp;чему готовить ребенка
+              </div>
+            </div>
+            <div style="display: flex; gap: 12px; align-items: flex-start">
+              <div
+                style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: #FFE3EC; display: flex; align-items: center; justify-content: center; margin-top: 1px">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F0326E" stroke-width="3"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+                </svg>
+              </div>
+              <div style="font-size: 16px; line-height: 1.45">Боитесь упустить момент: вдруг у&nbsp;ребенка есть талант,
+                а&nbsp;его никто не&nbsp;разглядел</div>
+            </div>
+            <div style="display: flex; gap: 12px; align-items: flex-start">
+              <div
+                style="flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: #FFE3EC; display: flex; align-items: center; justify-content: center; margin-top: 1px">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F0326E" stroke-width="3"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+                </svg>
+              </div>
+              <div style="font-size: 16px; line-height: 1.45">Ребенок пробует кружки и&nbsp;бросает, а&nbsp;годы
+                и&nbsp;деньги уходят без&nbsp;результата</div>
+            </div>
+            <div
+              style="border-top: 1px solid #E3E7F5; padding-top: 12px; font-size: 15px; line-height: 1.45; color: #3A425E">
+              После диагностики у&nbsp;вас будет понятный план под&nbsp;способности именно вашего ребенка.</div>
+          </div>
+          <h2 style="margin: 32px 0 12px; font-size: 20px"><span style="white-space: nowrap">Диагностика
+              «IT-компас»</span> покажет сильные стороны вашего ребенка и&nbsp;как их&nbsp;усилить:</h2>
+          <div
+            style="background: #10183A; color: #FFFFFF; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
+            <div style="font-size: 16px; line-height: 1.5; font-weight: 700">Успех в&nbsp;любой профессии теперь связан
+              с&nbsp;технологиями.</div>
+            <div style="font-size: 16px; line-height: 1.5">Это не&nbsp;про «сидеть в&nbsp;играх», а&nbsp;про умение
+              создавать свое. Художник рисует с&nbsp;нейросетями, биолог работает с&nbsp;данными, музыкант пишет треки
+              в&nbsp;цифровых студиях.</div>
+            <div
+              style="background: rgba(255,255,255,0.08); border-radius: 14px; padding: 16px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 20px; font-weight: 800; line-height: 1.25">
+              <div>Интерес ребенка</div>
+              <div style="font-size: 26px; line-height: 1; color: #F0326E">+</div>
+              <div>технологии</div>
+              <div style="font-size: 26px; line-height: 1; color: #F0326E">=</div>
+              <div>востребованная профессия</div>
+            </div>
+          </div>
+          <h2 style="margin: 32px 0 12px; font-size: 22px; font-weight: 800">Что вы узнаете:</h2>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <div
+              style="background: #FFFFFF; border-radius: 16px; padding: 14px 16px; font-size: 16px; line-height: 1.45">
+              <b>Сильные стороны.</b> Какие способности у&nbsp;ребенка выражены ярче всего.
+            </div>
+            <div
+              style="background: #FFFFFF; border-radius: 16px; padding: 14px 16px; font-size: 16px; line-height: 1.45">
+              <b>Как их распознать и&nbsp;развивать.</b> На&nbsp;что обращать внимание в&nbsp;его возрасте и&nbsp;что
+              поможет способностям раскрыться.
+            </div>
+            <div
+              style="background: #FFFFFF; border-radius: 16px; padding: 14px 16px; font-size: 16px; line-height: 1.45">
+              <b>Перспективные направления.</b> В&nbsp;каких отраслях и&nbsp;IT-направлениях его способности будут
+              востребованы.
+            </div>
+            <div
+              style="background: #FFFFFF; border-radius: 16px; padding: 14px 16px; font-size: 16px; line-height: 1.45">
+              <b>План развития.</b> Какие предметы и&nbsp;кружки выбрать и&nbsp;какие упражнения делать дома.
+            </div>
+          </div>
+
+          <h2 style="margin: 32px 0 12px; font-size: 22px; font-weight: 800">Как это проходит</h2>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <div style="display: flex; gap: 12px; align-items: flex-start">
+              <div
+                style="flex: 0 0 auto; width: 32px; height: 32px; border-radius: 50%; background: #2F5BEA; color: #FFFFFF; font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center">
+                1</div>
+              <div style="font-size: 16px; line-height: 1.45; padding-top: 4px"><b>Оставляете заявку —
+                  30&nbsp;секунд.</b> Куратор напишет в&nbsp;Max или&nbsp;позвонит и&nbsp;подберет удобное время.</div>
+            </div>
+            <div style="display: flex; gap: 12px; align-items: flex-start">
+              <div
+                style="flex: 0 0 auto; width: 32px; height: 32px; border-radius: 50%; background: #2F5BEA; color: #FFFFFF; font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center">
+                2</div>
+              <div style="font-size: 16px; line-height: 1.45; padding-top: 4px"><b>Онлайн-встреча, 60&nbsp;минут.</b>
+                Ребенок проходит тестирование и&nbsp;выполняет практические задания, вы рядом, методист ведет встречу.
+              </div>
+            </div>
+            <div style="display: flex; gap: 12px; align-items: flex-start">
+              <div
+                style="flex: 0 0 auto; width: 32px; height: 32px; border-radius: 50%; background: #2F5BEA; color: #FFFFFF; font-weight: 800; font-size: 15px; display: flex; align-items: center; justify-content: center">
+                3</div>
+              <div style="font-size: 16px; line-height: 1.45; padding-top: 4px"><b>Получаете план развития.</b>
+                Персональный отчет <span style="white-space: nowrap">«IT-компас»</span> под&nbsp;способности вашего
+                ребенка.</div>
+            </div>
+            <div
+              style="margin-top: 2px; background: #FFF6DB; border-radius: 12px; padding: 10px 14px; font-size: 15px; line-height: 1.45">
+              Подготовка не&nbsp;нужна — только компьютер с&nbsp;интернетом.</div>
+          </div>
+
+          <div
+            style="margin-top: 24px; background: #FFFFFF; border-radius: 20px; padding: 18px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center">
+            <div style="flex: 0 0 auto; position: relative; width: 92px; height: 116px; zoom: 0.65">
+              <div
+                style="position: absolute; left: 14px; top: 0; width: 78px; height: 104px; border-radius: 10px; background: #DCE4FE; transform: rotate(6deg)">
+              </div>
+              <div
+                style="position: absolute; left: 0; top: 8px; width: 80px; height: 106px; border-radius: 10px; background: #FFFFFF; border: 2px solid #D9DEF5; box-sizing: border-box; padding: 10px; display: flex; flex-direction: column; gap: 6px">
+                <div style="height: 8px; width: 46px; border-radius: 4px; background: #2F5BEA"></div>
+                <div style="height: 6px; border-radius: 3px; background: #E4E8F8"></div>
+                <div style="height: 6px; width: 70%; border-radius: 3px; background: #E4E8F8"></div>
+                <div style="height: 10px; width: 80%; border-radius: 5px; background: #9FB3FF"></div>
+                <div style="height: 10px; width: 55%; border-radius: 5px; background: #F0326E"></div>
+              </div>
+            </div>
+            <div style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+              <div style="font-size: 15px; line-height: 1.5; color: #3A425E"><b
+                  style="color: #10183A">В&nbsp;отчете:</b> способности ребенка, как их распознать и&nbsp;развивать
+                по&nbsp;возрасту, перспективные отрасли, подходящие профессии и&nbsp;образовательный маршрут.</div>
+            </div>
+          </div>
+
+          <h2 style="margin: 32px 0 12px; font-size: 22px; font-weight: 800">Частые вопросы</h2>
+          <div style="display: flex; flex-direction: column; gap: 10px">
+            <div style="background: #FFFFFF; border-radius: 16px; padding: 14px 16px">
+              <div style="font-size: 16px; font-weight: 800">Это точно бесплатно?</div>
+              <div style="margin-top: 4px; font-size: 15px; line-height: 1.45; color: #3A425E">Да. Диагностика
+                и&nbsp;отчет бесплатны в&nbsp;рамках федерального проекта «Атлас возможностей».</div>
+            </div>
+            <div style="background: #FFFFFF; border-radius: 16px; padding: 14px 16px">
+              <div style="font-size: 16px; font-weight: 800">Школа увидит результаты?</div>
+              <div style="margin-top: 4px; font-size: 15px; line-height: 1.45; color: #3A425E">Нет, отчет получает
+                только семья. Это не&nbsp;оценка и&nbsp;не диагноз, а&nbsp;рекомендации.</div>
+            </div>
+            <div style="background: #FFFFFF; border-radius: 16px; padding: 14px 16px">
+              <div style="font-size: 16px; font-weight: 800">Что будет после?</div>
+              <div style="margin-top: 4px; font-size: 15px; line-height: 1.45; color: #3A425E">Вы получите отчет
+                и&nbsp;рекомендации. При&nbsp;желании можно попробовать обучение в&nbsp;школе Rebotica — операторе
+                проекта «Атлас возможностей» — это не&nbsp;обязательно.</div>
+            </div>
+          </div>
+
+          <div style="margin-top: 28px; padding: 4px 0 4px 14px; border-left: 3px solid #F0326E; color: #10183A">
+            <div style="font-size: 16px; line-height: 1.5; font-style: italic">«Единственный способ делать великие дела
+              — любить то, что делаешь»</div>
+            <div style="margin-top: 4px; font-size: 13px; color: #5A6488">Стив Джобс, основатель Apple</div>
+          </div>
+          <a href="#form"
+            style="display: block; margin-top: 24px; text-align: center; background: #2F5BEA; color: #FFFFFF; text-decoration: none; font-size: 18px; font-weight: 800; padding: 18px; border-radius: 16px">Записаться
+            бесплатно</a>
+        </sc-if>
+
+        <sc-if value="{{submitted}}" hint-placeholder-val="{{ false }}">
+          <div style="padding-top: 24px; display: flex; flex-direction: column; gap: 16px">
+            <div
+              style="background: #FFFFFF; border-radius: 24px; padding: 28px 20px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px; box-shadow: 0 12px 32px rgba(16,24,58,0.10)">
+              <div
+                style="width: 72px; height: 72px; border-radius: 50%; background: #E6F6EE; display: flex; align-items: center; justify-content: center">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1E8E5A" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+                </svg>
+              </div>
+              <h1 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 800">Спасибо, заявка принята</h1>
+              <div style="font-size: 15px; line-height: 1.45; color: #3A425E">{{summary}}</div>
+              <sc-if value="{{isMax}}" hint-placeholder-val="{{ true }}">
+                <div
+                  style="width: 100%; box-sizing: border-box; background: #EEF2FD; border-radius: 14px; padding: 14px; font-size: 15px; line-height: 1.45; text-align: left; display: flex; flex-direction: column; gap: 12px">
+                  <div><b>Остался один шаг.</b> Откройте наш бот в&nbsp;Max и&nbsp;нажмите «Начать»&nbsp;— без этого
+                    куратор не&nbsp;сможет вам написать.</div><a href="{{botUrl}}" target="_blank" rel="noopener"
+                    style="display: block; text-align: center; text-decoration: none; background: #2F5BEA; color: #FFFFFF; font-size: 18px; font-weight: 800; padding: 16px; border-radius: 14px">Открыть
+                    бот в&nbsp;Max</a>
+                  <div style="font-size: 13px; color: #5A6488">Не&nbsp;получается открыть? Куратор позвонит
+                    на&nbsp;номер <b style="white-space: nowrap">{{phone}}</b>.</div>
+                </div>
+              </sc-if>
+              <sc-if value="{{isCall}}" hint-placeholder-val="{{ false }}">
+                <div
+                  style="width: 100%; box-sizing: border-box; background: #EEF2FD; border-radius: 14px; padding: 12px 14px; font-size: 15px; line-height: 1.45; text-align: left">
+                  Куратор позвонит вам на&nbsp;номер <b style="white-space: nowrap">{{phone}}</b> и&nbsp;согласует время
+                  встречи.</div>
+              </sc-if>
+            </div>
+            <div
+              style="background: #FFFFFF; border-radius: 20px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px">
+              <div style="font-size: 16px; font-weight: 800">Что дальше</div>
+              <div
+                style="font-size: 15px; line-height: 1.45; color: #3A425E; display: flex; flex-direction: column; gap: 4px">
+                <sc-if value="{{isMax}}" hint-placeholder-val="{{ true }}">
+                  <div>1. Нажмите «Начать» в&nbsp;боте Max.</div>
+                  <div>2. Куратор напишет вам и&nbsp;согласует удобное время.</div>
+                  <div>3. Перед встречей пришлем напоминание.</div>
+                </sc-if>
+                <sc-if value="{{isCall}}" hint-placeholder-val="{{ false }}">
+                  <div>1. Куратор позвонит вам и&nbsp;согласует удобное время.</div>
+                  <div>2. Перед встречей пришлем напоминание.</div>
+                  <div>3. В&nbsp;назначенное время подключитесь вместе с&nbsp;ребенком к&nbsp;компьютеру.</div>
+                </sc-if>
+                <sc-if value="{{isMax}}" hint-placeholder-val="{{ true }}">
+                  <div>4. В&nbsp;назначенное время подключитесь вместе с&nbsp;ребенком к&nbsp;компьютеру.</div>
+                </sc-if>
+              </div>
+            </div>
+          </div>
+        </sc-if>
+
+        <div style="margin-top: 28px; font-size: 12px; line-height: 1.6; color: #5A6488">
+          «Атлас&nbsp;возможностей»&nbsp;— федеральный образовательный проект. Оператор: АНО&nbsp;ДПО «Образовательные
+          технологии Реботика». Лицензия на&nbsp;образовательную деятельность: <span
+            style="white-space: nowrap">Л035-01298-77/01274231</span>.</div>
+      </div>
+    </div>
+
+    <sc-if value="{{showSample}}" hint-placeholder-val="{{ false }}">
+      <div onClick="{{closeSample}}" style="position: fixed; inset: 0; z-index: 50; background: rgba(16,24,58,0.45)">
+      </div>
+      <div role="dialog" aria-label="Пример отчета"
+        style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 51; max-width: 480px; max-height: 92vh; overflow-y: auto; margin: 0 auto; background: #FFFFFF; border-radius: 24px 24px 0 0; padding: 20px 0 calc(24px + env(safe-area-inset-bottom)); box-sizing: border-box; display: flex; flex-direction: column; gap: 14px; font-family: Inter, sans-serif; color: #10183A">
+        <div style="display: flex; justify-content: space-between; align-items: center; padding: 0 20px">
+          <div>
+            <div style="font-size: 20px; font-weight: 800">Пример отчета «IT-компас»</div>
+            <div style="font-size: 13px; color: #5A6488">26 страниц · листайте вправо</div>
+          </div><button type="button" onClick="{{closeSample}}" aria-label="Закрыть"
+            style="flex: 0 0 auto; width: 40px; height: 40px; border: none; border-radius: 50%; background: #F5F6FC; font-size: 20px; cursor: pointer; color: #10183A">×</button>
+        </div>
+        <div
+          style="display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 20px 12px; scroll-padding: 0 20px; -webkit-overflow-scrolling: touch">
+          <sc-for list="{{reportPages}}" as="p" hint-placeholder-count="3">
+            <div
+              style="flex: 0 0 78%; scroll-snap-align: start; position: relative; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 16px rgba(16,24,58,0.16); background: #FFFFFF; aspect-ratio: 720 / 1018">
+              <img src="{{p.src}}" alt="{{p.alt}}" loading="lazy"
+                style="display: block; width: 100%; height: 100%; object-fit: cover"><sc-if value="{{p.locked}}"
+                hint-placeholder-val="{{ false }}">
+                <div
+                  style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #10183A; color: #FFFFFF; border-radius: 12px; padding: 10px 14px; font-size: 14px; font-weight: 700; text-align: center; line-height: 1.35; width: 70%">
+                  Полная версия — в отчете вашего ребенка</div>
+              </sc-if>
+            </div>
+          </sc-for>
+        </div>
+        <div style="padding: 0 20px; font-size: 14px; line-height: 1.45; color: #5A6488">Пример для ученика 10 лет. Ваш
+          отчет будет составлен по результатам именно вашего ребенка.</div>
+        <div style="padding: 0 20px; display: flex"><button type="button" onClick="{{sampleToForm}}"
+            style="flex: 1; min-height: 56px; border: none; border-radius: 16px; background: #2F5BEA; color: #FFFFFF; font-size: 18px; font-weight: 800; font-family: Inter, sans-serif; cursor: pointer">Записаться
+            бесплатно</button></div>
+      </div>
+    </sc-if>
+  </template>
+  <div id="root"></div>
+  <script>
+
+    class DCLogic { constructor(props) { this.props = props; this.state = {}; } setState(p) { Object.assign(this.state, p); scheduleRender(); } }
+
+    function formatPhone(value, caret = value.length) {
+      const digits = value.replace(/\D/g, '');
+      const hasPrefix = /^\s*\+7/.test(value) || (/^[78]/.test(digits) && (digits.length === 1 || digits.length === 11));
+      const number = digits.slice(hasPrefix ? 1 : 0, hasPrefix ? 11 : 10);
+      let phone = digits ? '+7' : '';
+      if (number.length) phone += ' (' + number.slice(0, 3);
+      if (number.length > 3) phone += ') ' + number.slice(3, 6);
+      if (number.length > 6) phone += '-' + number.slice(6, 8);
+      if (number.length > 8) phone += '-' + number.slice(8);
+
+      // Keep the caret next to the same digit when the mask inserts punctuation.
+      let remaining = value.slice(0, caret).replace(/\D/g, '').length - Number(hasPrefix);
+      let position = Math.min(2, phone.length);
+      while (remaining > 0 && position < phone.length) {
+        if (/\d/.test(phone[position])) remaining--;
+        position++;
+      }
+      return { phone, position };
+    }
+
+    function handlePhoneDeletion(event) {
+      const input = event.target;
+      if (input.selectionStart !== input.selectionEnd || !event.cancelable) return;
+      const caret = input.selectionStart;
+      // Include adjacent separators in the browser's normal deletion.
+      if (event.inputType === 'deleteContentBackward') {
+        let start = caret;
+        while (start > 2 && /\D/.test(input.value[start - 1])) start--;
+        if (start > 2) input.setSelectionRange(start - 1, caret);
+        else if (input.value === '+7') input.select();
+        else event.preventDefault();
+      } else if (event.inputType === 'deleteContentForward') {
+        let end = Math.max(2, caret);
+        while (end < input.value.length && /\D/.test(input.value[end])) end++;
+        input.setSelectionRange(Math.max(2, caret), end + 1);
+      }
+    }
+
+    class Component extends DCLogic {
+      constructor(props) {
+        super(props);
+        this.state = { step: 1, grade: '', letter: '', letterOther: '', day: '', otherDate: '', parent: '', contact: 'max', phone: '', submitted: false, error: '', sample: false };
+        try { const saved = JSON.parse(localStorage.getItem('itc_form') || 'null'); if (saved && !saved.submitted) Object.assign(this.state, saved, { sample: false }); } catch (e) { }
+        this.state.phone = formatPhone(String(this.state.phone || '')).phone;
+      }
+      renderVals() {
+        const s = this.state;
+        try { localStorage.setItem('itc_form', JSON.stringify({ step: s.step, grade: s.grade, letter: s.letter, letterOther: s.letterOther, day: s.day, otherDate: s.otherDate, parent: s.parent, contact: s.contact, phone: s.phone, submitted: s.submitted })); } catch (e) { }
+        // ID школы из utm_source, например 524612SCH -> 524612
+        let rawId = '';
+        try { rawId = new URLSearchParams(window.location.search).get('utm_source') || ''; } catch (e) { }
+        const schoolId = rawId.replace(/\D/g, '');
+        const school = '';
+        const botName = this.props.botName ?? 'id6829165069_4_bot';
+        const botUrl = 'https://max.ru/' + botName + '?start=' + (schoolId || '0') + '_SCHWB';
+        const opt = (on) => 'min-height: 48px; display: flex; align-items: center; gap: 10px; padding: 0 14px; border-radius: 12px; font-size: 16px; font-weight: 600; font-family: Inter, sans-serif; cursor: pointer; color: #10183A; ' + (on ? 'background: #EEF2FD; border: 2px solid #2F5BEA' : 'background: #FFFFFF; border: 2px solid #D9DEF5');
+        const dotS = (on) => 'flex: 0 0 auto; width: 18px; height: 18px; border-radius: 50%; box-sizing: border-box; ' + (on ? 'border: 6px solid #2F5BEA; background: #FFFFFF' : 'border: 2px solid #A9B2D6; background: #FFFFFF');
+        const chip = (on) => 'min-height: 48px; padding: 0; border-radius: 12px; font-size: 17px; font-weight: 800; font-family: Inter, sans-serif; cursor: pointer; ' + (on ? 'background: #2F5BEA; color: #FFFFFF; border: 2px solid #2F5BEA' : 'background: #FFFFFF; color: #10183A; border: 2px solid #D9DEF5');
+        const grades = ['2', '3', '4', '5', '6', '7', '8', '9', '10'].map((v) => ({ label: v, style: chip(s.grade === v), pick: () => this.setState({ grade: v }) }));
+        const letters = ['А', 'Б', 'В', 'Г', 'Д', 'Е', 'Ж', 'И', 'К', 'Другая'].map((v) => ({ label: v, style: chip(s.letter === v) + (v === 'Другая' ? '; font-size: 12px' : ''), pick: () => this.setState({ letter: v }) }));
+        const letterVal = s.letter === 'Другая' ? s.letterOther.trim() : s.letter;
+        const ready1 = !!s.grade && !!letterVal;
+        const dayList = [{ id: 'Сегодня', hint: 'Куратор проверит свободные окна' }, { id: 'Завтра', hint: 'Куратор предложит удобное время' }, { id: 'Другой день', hint: 'Укажите удобную дату на следующем шаге' }];
+        const days = dayList.map((d) => ({ label: d.id, hint: d.hint, style: 'min-height: 64px; text-align: left; padding: 10px 16px; border-radius: 14px; font-size: 17px; font-weight: 800; font-family: Inter, sans-serif; cursor: pointer; ' + (s.day === d.id ? 'background: #EEF2FD; color: #10183A; border: 2px solid #2F5BEA' : 'background: #FFFFFF; color: #10183A; border: 2px solid #D9DEF5'), pick: () => this.setState({ day: d.id, step: 3 }) }));
+        const isOtherDay = s.day === 'Другой день';
+        const selectedDay = isOtherDay && s.otherDate ? 'Другой день (' + s.otherDate.split('-').reverse().join('.') + ')' : s.day;
+        const summary = (s.grade ? s.grade + (letterVal ? letterVal : '') + ' класс' : '') + (s.day ? ' · ' + selectedDay.toLowerCase() : '');
+        return {
+          school, grades, letters, days, summary, isOtherDay, otherDate: s.otherDate,
+          onOtherDate: (e) => this.setState({ otherDate: e.target.value, error: '' }),
+          stepNum: s.step, canBack: s.step > 1, showLetters: !!s.grade,
+          barStyle: 'height: 6px; border-radius: 3px; background: #2F5BEA; width: ' + Math.round(s.step / 3 * 100) + '%',
+          isStep1: s.step === 1, isStep2: s.step === 2, isStep3: s.step === 3,
+          isOtherLetter: s.letter === 'Другая', letterOther: s.letterOther,
+          next1Style: 'min-height: 56px; border: none; border-radius: 16px; font-size: 18px; font-weight: 800; font-family: Inter, sans-serif; cursor: pointer; ' + (ready1 ? 'background: #2F5BEA; color: #FFFFFF' : 'background: #E4E8F8; color: #7A83A6'),
+          next1: () => { if (ready1) this.setState({ step: 2 }); },
+          back: () => this.setState({ step: Math.max(1, s.step - 1), error: '' }),
+          parent: s.parent,
+          onParent: (e) => this.setState({ parent: e.target.value, error: '' }),
+          onLetterOther: (e) => this.setState({ letterOther: e.target.value.toUpperCase() }),
+          hasError: !!s.error, error: s.error,
+          showSample: !!s.sample,
+          reportPages: ['report/p01.jpg', 'report/p02.jpg', 'report/p03.jpg', 'report/p04.jpg', 'report/p05.jpg', 'report/p06.jpg', 'report/p07.jpg', 'report/p08.jpg', 'report/p09.jpg', 'report/p10.jpg', 'report/p11.jpg', 'report/p12.jpg', 'report/p13.jpg', 'report/p14.jpg', 'report/p15.jpg', 'report/p16.jpg', 'report/p17.jpg', 'report/p18.jpg', 'report/p19.jpg', 'report/p20.jpg', 'report/p21.jpg', 'report/p22.jpg', 'report/p23.jpg', 'report/p24.jpg', 'report/p25.jpg', 'report/p26.jpg'].map((src, i) => ({ src, alt: 'Страница ' + (i + 1) + ' примера отчета', locked: ![1, 2, 6, 11, 13, 19, 26].includes(i + 1) })),
+          openSample: () => this.setState({ sample: true }),
+          closeSample: () => this.setState({ sample: false }),
+          sampleToForm: () => { this.setState({ sample: false }); try { document.getElementById('form').scrollIntoView({ behavior: 'smooth' }); } catch (e) { } },
+          isMax: s.contact === 'max', isCall: s.contact === 'call', phone: s.phone,
+          maxStyle: opt(s.contact === 'max'), callStyle: opt(s.contact === 'call'),
+          maxDot: dotS(s.contact === 'max'), callDot: dotS(s.contact === 'call'),
+          pickMax: () => this.setState({ contact: 'max', error: '' }),
+          pickCall: () => this.setState({ contact: 'call', error: '' }),
+          onPhoneBeforeInput: handlePhoneDeletion,
+          onPhone: (e) => {
+            const input = e.target;
+            const { phone, position } = formatPhone(input.value, input.selectionStart);
+            input.value = phone;
+            input.setSelectionRange(position, position);
+            this.setState({ phone, error: '' });
+          },
+          botBtnStyle: 'display: block; width: 100%; box-sizing: border-box; text-decoration: none; font-size: 19px; font-weight: 800; padding: 18px; border-radius: 16px; ' + (s.contact === 'call' ? 'background: #FFFFFF; color: #2F5BEA; border: 2px solid #2F5BEA' : 'background: #2F5BEA; color: #FFFFFF'),
+          showForm: !s.submitted, submitted: s.submitted,
+          botUrl, schoolId,
+          submitting: !!s.submitting,
+          submitLabel: s.submitting ? 'Отправляем…' : 'Зафиксировать место',
+          submit: async () => {
+            if (s.submitting || s.submitted) return;
+            if (isOtherDay && !s.otherDate) { this.setState({ error: 'Укажите удобную дату' }); return; }
+            if (s.parent.trim().split(/\s+/).length < 2) { this.setState({ error: 'Укажите имя и фамилию' }); return; }
+            if (!/^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$/.test(s.phone)) { this.setState({ error: 'Введите номер полностью в формате +7 (999) 123-45-67' }); return; }
+            const source = (schoolId || '0') + '_SCHWB';
+            const comments = [];
+            if (schoolId) comments.push({ text: 'Сделка школы: https://rebotica.bitrix24.ru/crm/deal/details/' + schoolId + '/' });
+            comments.push(
+              {
+                text: `Ситуация: родитель оставил заявку через классного руководителя ребенка в рамках проекта «Атлас возможностей». Его заинтересовал бесплатный онлайн-урок «Как ИИ меняет профессии и где раскроются способности вашего ребенка» для учеников 2–10 классов.
+
+Что будет на уроке:
+
+методист расскажет, как искусственный интеллект меняет профессии и какие направления будут востребованы;
+ребенок выполнит практическое задание;
+методист покажет, где раскроются способности ребенка;
+по итогам семья получит персональный отчет «IT-компас» и рекомендации по кружкам, предметам, куда сделать акцент.
+
+Формат: онлайн, 60 минут, один на один с методистом, бесплатно. ` },
+              { text: 'Где удобнее связаться? ' + (s.contact === 'call' ? 'Звонок' : 'В Max') + '\nКакой день? ' + selectedDay }
+            );
+            const payload = {
+              contact: { NAME: s.parent.trim(), PHONE: s.phone.trim() },
+              deal: {
+                TITLE: 'WEB Диагностика IT-компас (школы)',
+                SOURCE_ID: 'ADVERTISING',
+                UF_CRM_1792075392: 'D_ITcompas',
+                UF_CRM_1761121208: (s.contact === 'call' ? 'Звонок' : 'В Max'),
+                UF_CRM_1792075796: 'web',
+                UF_CRM_1794328659395: 'web',
+                UF_CRM_1792752116647: s.grade + letterVal,
+                UTM_SOURCE: source,
+                UTM_MEDIUM: 'CPC',
+                UTM_CONTENT: 'AiLesson',
+                UF_CRM_1687952437: 'Неизвестная школа бесплатный урок + диагностика IT-компас. Ребенок также выполнит практические задания, а методист покажет, в чем его сильная сторона: логика, визуальное мышление или что-то другое. По итогам вы получите персональный отчет «IT-компас» о способностях вашего ребенка (в PDF, 15-20 страниц).',
+                UF_CRM_1677064390: source + '_CPC_AiLesson',
+                UF_CRM_1676903609284: 272,
+                UF_CRM_1676903541203: '',
+                UF_CRM_1683543049598: '',
+                CATEGORY_ID: '90',
+                STAGE_ID: 'C90:NEW',
+                ORIGIN_ID: source + '_SCHWB',
+                COMMENTS: s.day
+              },
+              comments
+            };
+            this.setState({ submitting: true, error: '' });
+            try {
+              const response = await fetch('https://n8n.rebotica.ru/webhook/7d4d6a3c-49ce-4050-99d3-8ff0c0e6a82a', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(payload)
+              });
+              if (!response.ok) throw new Error('HTTP ' + response.status);
+            } catch (e) {
+              this.setState({ submitting: false, error: 'Не удалось отправить заявку. Попробуйте ещё раз.' });
+              return;
+            }
+            this.setState({ submitted: true, submitting: false });
+            try { window.scrollTo(0, 0); } catch (e) { }
+          }
+        };
+      }
+    }
+
+    const PROPS = { "botName": "id6829165069_4_bot" };
+    const comp = new Component(PROPS);
+    const tpl = document.getElementById('tpl');
+    const root = document.getElementById('root');
+    let pending = false;
+    function scheduleRender() { if (pending) return; pending = true; Promise.resolve().then(() => { pending = false; render(); }); }
+    function look(expr, scope) { expr = expr.trim(); if (expr === 'true') return true; if (expr === 'false') return false; const parts = expr.split('.'); let v = parts[0] in scope ? scope[parts[0]] : undefined; for (const p of parts.slice(1)) v = v == null ? undefined : v[p]; return v; }
+    const RX = /\{\{([^}]*)\}\}/g;
+    function sub(str, scope) { const only = str.match(/^\{\{([^}]*)\}\}$/); if (only) return look(only[1], scope); return str.replace(RX, (_, e) => { const v = look(e, scope); return v == null ? '' : String(v); }); }
+    function proc(node, scope) {
+      if (node.nodeType === 3) { if (node.nodeValue.includes('{{')) node.nodeValue = String(sub(node.nodeValue, scope) ?? ''); return [node]; }
+      if (node.nodeType !== 1) return [node];
+      const tag = node.tagName.toLowerCase();
+      if (tag === 'sc-if') { const v = sub(node.getAttribute('value'), scope); if (!v) return []; return [...node.childNodes].flatMap(c => proc(c, scope)); }
+      if (tag === 'sc-for') { const list = sub(node.getAttribute('list'), scope) || []; const as = node.getAttribute('as'); const out = []; list.forEach(item => { const sc = Object.assign({}, scope, { [as]: item });[...node.childNodes].forEach(c => out.push(...proc(c.cloneNode(true), sc))); }); return out; }
+      for (const a of [...node.attributes]) {
+        if (a.name.startsWith('hint-')) { node.removeAttribute(a.name); continue; }
+        if (!a.value.includes('{{')) continue;
+        const v = sub(a.value, scope);
+        if (a.name.startsWith('on')) { node.removeAttribute(a.name); if (typeof v === 'function') node.addEventListener(a.name.slice(2) === 'input' ? 'input' : a.name.slice(2), v); continue; }
+        if (a.name === 'disabled') { node.toggleAttribute('disabled', !!v); continue; }
+        if (a.name === 'value') { node.removeAttribute('value'); node.value = v == null ? '' : String(v); continue; }
+        node.setAttribute(a.name, v == null ? '' : String(v));
+      }
+      const kids = [...node.childNodes]; kids.forEach(c => { const r = proc(c, scope); if (r.length === 1 && r[0] === c) return; r.forEach(x => node.insertBefore(x, c)); c.remove(); });
+      return [node];
+    }
+    function render() {
+      const ae = document.activeElement, fid = ae && ae.id, ss = ae && ae.selectionStart, se = ae && ae.selectionEnd;
+      const vals = comp.renderVals();
+      const frag = tpl.content.cloneNode(true);
+      [...frag.childNodes].forEach(c => { const r = proc(c, vals); if (r.length === 1 && r[0] === c) return; r.forEach(x => frag.insertBefore(x, c)); c.remove(); });
+      root.replaceChildren(frag);
+      if (fid) { const el = document.getElementById(fid); if (el) { el.focus(); try { if (ss != null) el.setSelectionRange(ss, se); } catch (e) { } } }
+    }
+    render();
+
+  </script>
+</body>
+
+</html>
