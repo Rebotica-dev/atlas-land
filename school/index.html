@@ -99,9 +99,7 @@
 
         <sc-if value="{{showForm}}" hint-placeholder-val="{{ true }}">
           <div style="display: flex; flex-direction: column; padding-top: 22px">
-            <h1
-              style="margin: 0; font-size: clamp(22px, 6.6vw, 26px); line-height: 1.18; letter-spacing: -0.01em; font-weight: 800">
-              Какие у&nbsp;ребенка способности и&nbsp;куда его направить?</h1>
+            <h1 style="margin: 0; font-size: clamp(24px, 7vw, 28px); line-height: 1.15; letter-spacing: -0.015em; font-weight: 800; text-wrap: balance">Какие у&nbsp;ребенка способности <span style="color: #2F5BEA; white-space: nowrap">и&nbsp;куда его направить?</span></h1>
             <div style="margin-top: 10px; font-size: 16px; line-height: 1.45; color: #3A425E"><b>Диагностика <span
                   style="white-space: nowrap"><span style="white-space: nowrap">«IT-компас»</span></span>
                 за&nbsp;60&nbsp;минут:</b> тестирование и&nbsp;практические задания с&nbsp;методистом. Родитель
@@ -482,7 +480,7 @@
         </div>
 
         <sc-if value="{{showForm}}" hint-placeholder-val="{{ true }}">
-          <div style="margin-top: 18px; background: #2857A8; color: #FFFFFF; border-radius: 999px; padding: 16px; text-align: center; font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em">Прием заявок до&nbsp;{{deadline}}</div>
+          <a href="#form" style="display: block; text-decoration: none; margin-top: 18px; background: #2857A8; color: #FFFFFF; border-radius: 999px; padding: 16px; text-align: center; font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em">Прием заявок до&nbsp;{{deadline}}</a>
 
           <div style="margin-top: 14px; background: #F6F6F8; border-radius: 28px; padding: 22px 18px 24px; text-align: center">
             <div style="display: inline-block; background: #FFFFFF; border-radius: 999px; padding: 10px 20px; font-size: 14px; font-weight: 500; line-height: 1.35; color: #1B1B1F">Профориентационный проект<br></div>
@@ -584,7 +582,7 @@
         </div>
 
         <sc-if value="{{showForm}}" hint-placeholder-val="{{ true }}">
-          <div style="margin-top: 18px; background: #2F5BEA; color: #FFFFFF; border-radius: 999px; padding: 16px; text-align: center; font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em">Прием заявок до&nbsp;{{deadline}}</div>
+          <a href="#form" style="display: block; text-decoration: none; margin-top: 18px; background: #2F5BEA; color: #FFFFFF; border-radius: 999px; padding: 16px; text-align: center; font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em">Прием заявок до&nbsp;{{deadline}}</a>
           <div style="margin-top: 14px; background: #FFFFFF; border-radius: 24px; padding: 22px 18px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px">
             <div style="background: #F5F6FC; border-radius: 999px; padding: 8px 16px; font-size: 13px; font-weight: 700; color: #3A425E">Профориентационный проект</div>
             <h1 style="margin: 0; font-size: clamp(24px, 7.4vw, 30px); line-height: 1.12; font-weight: 800; text-transform: uppercase; letter-spacing: -0.01em">Какие у&nbsp;ребенка способности <span style="color: #2F5BEA">и&nbsp;куда его направить?</span></h1>
@@ -729,6 +727,9 @@
       }
       renderVals() {
         const s = this.state;
+        const deadlineDate = new Date();
+        deadlineDate.setDate(deadlineDate.getDate() + 3);
+        const deadline = deadlineDate.toLocaleDateString('ru-RU', { day: 'numeric', month: 'long' }).replace(' ', '\u00a0');
         try { localStorage.setItem('itc_form', JSON.stringify({ step: s.step, grade: s.grade, letter: s.letter, letterOther: s.letterOther, day: s.day, otherDate: s.otherDate, parent: s.parent, contact: s.contact, phone: s.phone, submitted: s.submitted })); } catch (e) { }
         const school = '';
         const botName = this.props.botName ?? 'id6829165069_4_bot';
@@ -746,7 +747,7 @@
         const selectedDay = isOtherDay && s.otherDate ? 'Другой день (' + s.otherDate.split('-').reverse().join('.') + ')' : s.day;
         const summary = (s.grade ? s.grade + (letterVal ? letterVal : '') + ' класс' : '') + (s.day ? ' · ' + selectedDay.toLowerCase() : '');
         return {
-          school, grades, letters, days, summary, isOtherDay, otherDate: s.otherDate,
+          deadline, school, grades, letters, days, summary, isOtherDay, otherDate: s.otherDate,
           onOtherDate: (e) => this.setState({ otherDate: e.target.value, error: '' }),
           stepNum: s.step, canBack: s.step > 1, showLetters: !!s.grade,
           barStyle: 'height: 6px; border-radius: 3px; background: #2F5BEA; width: ' + Math.round(s.step / 3 * 100) + '%',
