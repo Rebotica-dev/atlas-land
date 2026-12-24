@@ -401,7 +401,11 @@
                 <div
                   style="width: 100%; box-sizing: border-box; background: #EEF2FD; border-radius: 14px; padding: 12px 14px; font-size: 15px; line-height: 1.45; text-align: left">
                   Куратор позвонит вам на&nbsp;номер <b style="white-space: nowrap">{{phone}}</b> и&nbsp;согласует время
-                  встречи.</div>
+                  встречи.
+                  <p style="margin: 12px 0"><b>Подпишитесь на&nbsp;наш бот в&nbsp;Max</b>, чтобы мы&nbsp;отправили ссылку на&nbsp;подключение ко&nbsp;встрече. Откройте бот и&nbsp;нажмите «Начать».</p>
+                  <a href="{{botUrl}}" target="_blank" rel="noopener"
+                    style="display: block; text-align: center; text-decoration: none; background: #2F5BEA; color: #FFFFFF; font-size: 18px; font-weight: 800; padding: 16px; border-radius: 14px">Подписаться в Max</a>
+                </div>
               </sc-if>
             </div>
             <div
@@ -415,9 +419,10 @@
                   <div>3. Перед встречей пришлем напоминание.</div>
                 </sc-if>
                 <sc-if value="{{isCall}}" hint-placeholder-val="{{ false }}">
-                  <div>1. Куратор позвонит вам и&nbsp;согласует удобное время.</div>
-                  <div>2. Перед встречей пришлем напоминание.</div>
-                  <div>3. В&nbsp;назначенное время подключитесь вместе с&nbsp;ребенком к&nbsp;компьютеру.</div>
+                  <div>1. Подпишитесь на бот в&nbsp;Max&nbsp;— туда придет ссылка на подключение.</div>
+                  <div>2. Куратор позвонит вам и&nbsp;согласует удобное время.</div>
+                  <div>3. Перед встречей пришлем напоминание.</div>
+                  <div>4. В&nbsp;назначенное время подключитесь вместе с&nbsp;ребенком к&nbsp;компьютеру.</div>
                 </sc-if>
                 <sc-if value="{{isMax}}" hint-placeholder-val="{{ true }}">
                   <div>4. В&nbsp;назначенное время подключитесь вместе с&nbsp;ребенком к&nbsp;компьютеру.</div>
@@ -553,13 +558,17 @@
               <h1 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 800">Спасибо, заявка принята</h1>
               <div style="font-size: 15px; line-height: 1.45; color: #3A425E">{{summary}}</div>
               <sc-if value="{{isMax}}" hint-placeholder-val="{{ true }}"><div style="width: 100%; box-sizing: border-box; background: #EEF2FD; border-radius: 14px; padding: 14px; font-size: 15px; line-height: 1.45; text-align: left; display: flex; flex-direction: column; gap: 12px"><div><b>Остался один шаг.</b> Откройте наш бот в&nbsp;Max и&nbsp;нажмите «Начать»&nbsp;— без этого куратор не&nbsp;сможет вам написать.</div><a href="{{botUrl}}" target="_blank" rel="noopener" style="display: block; text-align: center; text-decoration: none; background: #2F5BEA; color: #FFFFFF; font-size: 18px; font-weight: 800; padding: 16px; border-radius: 14px">Открыть бот в&nbsp;Max</a><div style="font-size: 13px; color: #5A6488">Не&nbsp;получается открыть? Куратор позвонит на&nbsp;номер <b style="white-space: nowrap">{{phone}}</b>.</div></div></sc-if>
-              <sc-if value="{{isCall}}" hint-placeholder-val="{{ false }}"><div style="width: 100%; box-sizing: border-box; background: #EEF2FD; border-radius: 14px; padding: 12px 14px; font-size: 15px; line-height: 1.45; text-align: left">Куратор позвонит вам на&nbsp;номер <b style="white-space: nowrap">{{phone}}</b> и&nbsp;согласует время урока.</div></sc-if>
+              <sc-if value="{{isCall}}" hint-placeholder-val="{{ false }}"><div style="width: 100%; box-sizing: border-box; background: #EEF2FD; border-radius: 14px; padding: 12px 14px; font-size: 15px; line-height: 1.45; text-align: left">Куратор позвонит вам на&nbsp;номер <b style="white-space: nowrap">{{phone}}</b> и&nbsp;согласует время урока.
+                  <p style="margin: 12px 0"><b>Подпишитесь на&nbsp;наш бот в&nbsp;Max</b>, чтобы мы&nbsp;отправили ссылку на&nbsp;подключение ко&nbsp;встрече. Откройте бот и&nbsp;нажмите «Начать».</p>
+                  <a href="{{botUrl}}" target="_blank" rel="noopener"
+                    style="display: block; text-align: center; text-decoration: none; background: #2F5BEA; color: #FFFFFF; font-size: 18px; font-weight: 800; padding: 16px; border-radius: 14px">Подписаться в Max</a>
+                </div></sc-if>
             </div>
             <div style="background: #FFFFFF; border-radius: 20px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px">
               <div style="font-size: 16px; font-weight: 800">Что дальше</div>
               <div style="font-size: 15px; line-height: 1.45; color: #3A425E; display: flex; flex-direction: column; gap: 4px">
                 <sc-if value="{{isMax}}" hint-placeholder-val="{{ true }}"><div>1. Нажмите «Начать» в&nbsp;боте Max.</div><div>2. Куратор напишет вам и&nbsp;согласует удобное время.</div><div>3. Перед встречей пришлем напоминание.</div></sc-if>
-                <sc-if value="{{isCall}}" hint-placeholder-val="{{ false }}"><div>1. Куратор позвонит вам и&nbsp;согласует удобное время.</div><div>2. Перед встречей пришлем напоминание.</div><div>3. В&nbsp;назначенное время подключитесь вместе с&nbsp;ребенком к&nbsp;компьютеру.</div></sc-if>
+                <sc-if value="{{isCall}}" hint-placeholder-val="{{ false }}"><div>1. Подпишитесь на бот в&nbsp;Max&nbsp;— туда придет ссылка на подключение.</div><div>2. Куратор позвонит вам и&nbsp;согласует удобное время.</div><div>3. Перед встречей пришлем напоминание.</div><div>4. В&nbsp;назначенное время подключитесь вместе с&nbsp;ребенком к&nbsp;компьютеру.</div></sc-if>
                 <sc-if value="{{isMax}}" hint-placeholder-val="{{ true }}"><div>4. В&nbsp;назначенное время подключитесь вместе с&nbsp;ребенком к&nbsp;компьютеру.</div></sc-if>
               </div>
             </div>
@@ -651,13 +660,17 @@
               <h1 style="margin: 0; font-size: 26px; line-height: 1.2; font-weight: 800">Спасибо, заявка принята</h1>
               <div style="font-size: 15px; line-height: 1.45; color: #3A425E">{{summary}}</div>
               <sc-if value="{{isMax}}" hint-placeholder-val="{{ true }}"><div style="width: 100%; box-sizing: border-box; background: #EEF2FD; border-radius: 14px; padding: 14px; font-size: 15px; line-height: 1.45; text-align: left; display: flex; flex-direction: column; gap: 12px"><div><b>Остался один шаг.</b> Откройте наш бот в&nbsp;Max и&nbsp;нажмите «Начать»&nbsp;— без этого куратор не&nbsp;сможет вам написать.</div><a href="{{botUrl}}" target="_blank" rel="noopener" style="display: block; text-align: center; text-decoration: none; background: #2F5BEA; color: #FFFFFF; font-size: 18px; font-weight: 800; padding: 16px; border-radius: 14px">Открыть бот в&nbsp;Max</a><div style="font-size: 13px; color: #5A6488">Не&nbsp;получается открыть? Куратор позвонит на&nbsp;номер <b style="white-space: nowrap">{{phone}}</b>.</div></div></sc-if>
-              <sc-if value="{{isCall}}" hint-placeholder-val="{{ false }}"><div style="width: 100%; box-sizing: border-box; background: #EEF2FD; border-radius: 14px; padding: 12px 14px; font-size: 15px; line-height: 1.45; text-align: left">Куратор позвонит вам на&nbsp;номер <b style="white-space: nowrap">{{phone}}</b> и&nbsp;согласует время встречи.</div></sc-if>
+              <sc-if value="{{isCall}}" hint-placeholder-val="{{ false }}"><div style="width: 100%; box-sizing: border-box; background: #EEF2FD; border-radius: 14px; padding: 12px 14px; font-size: 15px; line-height: 1.45; text-align: left">Куратор позвонит вам на&nbsp;номер <b style="white-space: nowrap">{{phone}}</b> и&nbsp;согласует время встречи.
+                  <p style="margin: 12px 0"><b>Подпишитесь на&nbsp;наш бот в&nbsp;Max</b>, чтобы мы&nbsp;отправили ссылку на&nbsp;подключение ко&nbsp;встрече. Откройте бот и&nbsp;нажмите «Начать».</p>
+                  <a href="{{botUrl}}" target="_blank" rel="noopener"
+                    style="display: block; text-align: center; text-decoration: none; background: #2F5BEA; color: #FFFFFF; font-size: 18px; font-weight: 800; padding: 16px; border-radius: 14px">Подписаться в Max</a>
+                </div></sc-if>
             </div>
             <div style="background: #FFFFFF; border-radius: 20px; padding: 16px 18px; display: flex; flex-direction: column; gap: 10px">
               <div style="font-size: 16px; font-weight: 800">Что дальше</div>
               <div style="font-size: 15px; line-height: 1.45; color: #3A425E; display: flex; flex-direction: column; gap: 4px">
                 <sc-if value="{{isMax}}" hint-placeholder-val="{{ true }}"><div>1. Нажмите «Начать» в&nbsp;боте Max.</div><div>2. Куратор напишет вам и&nbsp;согласует удобное время.</div><div>3. Перед встречей пришлем напоминание.</div></sc-if>
-                <sc-if value="{{isCall}}" hint-placeholder-val="{{ false }}"><div>1. Куратор позвонит вам и&nbsp;согласует удобное время.</div><div>2. Перед встречей пришлем напоминание.</div><div>3. В&nbsp;назначенное время подключитесь вместе с&nbsp;ребенком к&nbsp;компьютеру.</div></sc-if>
+                <sc-if value="{{isCall}}" hint-placeholder-val="{{ false }}"><div>1. Подпишитесь на бот в&nbsp;Max&nbsp;— туда придет ссылка на подключение.</div><div>2. Куратор позвонит вам и&nbsp;согласует удобное время.</div><div>3. Перед встречей пришлем напоминание.</div><div>4. В&nbsp;назначенное время подключитесь вместе с&nbsp;ребенком к&nbsp;компьютеру.</div></sc-if>
                 <sc-if value="{{isMax}}" hint-placeholder-val="{{ true }}"><div>4. В&nbsp;назначенное время подключитесь вместе с&nbsp;ребенком к&nbsp;компьютеру.</div></sc-if>
               </div>
             </div>
@@ -677,6 +690,7 @@
     const schoolId = campaign ? campaign[1] || '' : utmSource.replace(/\D/g, '');
     const suffix = campaign ? campaign[2].toUpperCase() : 'SCHWB';
     const source = (schoolId || '0') + '_' + suffix;
+    const utmContent = suffix === 'SCHITWB' ? 'ITLesson' : 'ITcompas';
 
     class DCLogic { constructor(props) { this.props = props; this.state = {}; } setState(p) { Object.assign(this.state, p); scheduleRender(); } }
 
@@ -788,26 +802,26 @@
             if (isOtherDay && !s.otherDate) { this.setState({ error: 'Укажите удобную дату' }); return; }
             if (s.parent.trim().split(/\s+/).length < 2) { this.setState({ error: 'Укажите имя и фамилию' }); return; }
             if (!/^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$/.test(s.phone)) { this.setState({ error: 'Введите номер полностью в формате +7 (999) 123-45-67' }); return; }
-            const comments = [];
-            if (schoolId) comments.push({ text: 'Сделка школы: https://rebotica.bitrix24.ru/crm/deal/details/' + schoolId + '/' });
-            comments.push(
-              {
-                text: `Ситуация: родитель оставил заявку через классного руководителя ребенка в рамках проекта «Атлас возможностей». Его заинтересовал бесплатный онлайн-урок «Как ИИ меняет профессии и где раскроются способности вашего ребенка» для учеников 2–10 классов.
+//             const comments = [];
+//             if (schoolId) comments.push({ text: 'Сделка школы: https://rebotica.bitrix24.ru/crm/deal/details/' + schoolId + '/' });
+//             comments.push(
+//               {
+//                 text: `Ситуация: родитель оставил заявку через классного руководителя ребенка в рамках проекта «Атлас возможностей». Его заинтересовал бесплатный онлайн-урок «Как ИИ меняет профессии и где раскроются способности вашего ребенка» для учеников 2–10 классов.
 
-Что будет на уроке:
+// Что будет на уроке:
 
-методист расскажет, как искусственный интеллект меняет профессии и какие направления будут востребованы;
-ребенок выполнит практическое задание;
-методист покажет, где раскроются способности ребенка;
-по итогам семья получит персональный отчет «IT-компас» и рекомендации по кружкам, предметам, куда сделать акцент.
+// методист расскажет, как искусственный интеллект меняет профессии и какие направления будут востребованы;
+// ребенок выполнит практическое задание;
+// методист покажет, где раскроются способности ребенка;
+// по итогам семья получит персональный отчет «IT-компас» и рекомендации по кружкам, предметам, куда сделать акцент.
 
-Формат: онлайн, 60 минут, один на один с методистом, бесплатно. ` },
-              { text: 'Где удобнее связаться? ' + (s.contact === 'call' ? 'Звонок' : 'В Max') + '\nКакой день? ' + selectedDay }
-            );
+// Формат: онлайн, 60 минут, один на один с методистом, бесплатно. ` },
+//               { text: 'Где удобнее связаться? ' + (s.contact === 'call' ? 'Звонок' : 'В Max') + '\nКакой день? ' + selectedDay }
+//             );
             const payload = {
               contact: { NAME: s.parent.trim(), PHONE: s.phone.trim() },
               deal: {
-                TITLE: 'WEB Диагностика IT-компас (школы)',
+                TITLE: 'WEB Диагностика IT-компас (школы)' + (s.contact === 'max' ? ' MAX' : ''),
                 SOURCE_ID: 'ADVERTISING',
                 UF_CRM_1792075392: 'D_ITcompas',
                 UF_CRM_1761121208: (s.contact === 'call' ? 'Звонок' : 'В Max'),
@@ -815,10 +829,10 @@
                 UF_CRM_1794328659395: 'web',
                 UF_CRM_1792752116647: s.grade + letterVal,
                 UTM_SOURCE: source,
-                UTM_MEDIUM: 'CPC',
-                UTM_CONTENT: 'AiLesson',
+                UTM_MEDIUM: 'CPL',
+                UTM_CONTENT: utmContent,
                 UF_CRM_1687952437: 'Неизвестная школа бесплатный урок + диагностика IT-компас. Ребенок также выполнит практические задания, а методист покажет, в чем его сильная сторона: логика, визуальное мышление или что-то другое. По итогам вы получите персональный отчет «IT-компас» о способностях вашего ребенка (в PDF, 15-20 страниц).',
-                UF_CRM_1677064390: (schoolId || '0') + '_SCHWB_CPC_AiLesson',
+                UF_CRM_1677064390: source + '_CPL_' + utmContent,
                 UF_CRM_1676903609284: 272,
                 UF_CRM_1676903541203: '',
                 UF_CRM_1683543049598: '',
@@ -827,7 +841,7 @@
                 ORIGIN_ID: source,
                 COMMENTS: s.day
               },
-              comments
+             // comments
             };
             this.setState({ submitting: true, error: '' });
             try {
