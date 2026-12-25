@@ -277,7 +277,7 @@ function meet(i,scroll){const p=P[i];if(met==i&&!scroll)return home();open(p.hom
 
 // Плюсик: позови родителя
 const link=c=>{const u=new URL(CITY.signup);for(const[k,v]of Object.entries({...CITY.utm,utm_content:c}))u.searchParams.set(k,v);return u.href};
-const msg=()=>`Мама, папа, привет! Наш ${CITY.className} строит свой город на карте. Чтобы там появился мой герой, нужно пройти диагностику «IT-компас»: это онлайн-встреча на 60 минут, вы рядом. Запишите меня, пожалуйста: ${link('from_child')}`;
+const msg=()=>`Мама, папа, привет! Наш ${CITY.className} строит свой город на карте. Чтобы там появился мой герой, нужно пройти диагностику «IT-компас». Это встреча на 60 минут вместе с родителем. Запишите меня по ссылке: ${link('from_child')}`;
 $('#more').href=link('parents_block');
 $('#pals').innerHTML=P.slice(0,6).map(img).join('');
 function join(k){const a=AREAS[k];$('#dp').textContent=(a?.empty?`${a.name} ждет первого жителя. `:a?`${a.name} рад новым соседям. `:'')+'Где именно поселится твой герой, покажет диагностика «IT-компас». Записать на нее может только взрослый.';
