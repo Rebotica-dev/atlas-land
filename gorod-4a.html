@@ -128,7 +128,7 @@ header{display:flex;justify-content:space-between;align-items:center;gap:16px;pa
 .ar{display:grid;gap:18px;align-items:center;grid-template-columns:repeat(2,minmax(0,1fr))}
 #crest{grid-column:1/-1;width:min(100%,520px);margin:auto;transition:transform .2s;display:block;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .star{position:fixed;z-index:30;pointer-events:none}
-.ar div{background:#fff;color:var(--ink);border-radius:16px;padding:18px;line-height:1.35}.ar div,#crew span,#dreams div,.hud,.end li{overflow-wrap:break-word;hyphens:auto}.ar b{display:block;font:700 clamp(23px,3vw,34px)/1.1 var(--h);color:var(--pink);margin-bottom:5px}
+.ar div{background:#fff;color:var(--ink);border-radius:16px;padding:18px;line-height:1.35}.ar div,#crew span,#dreams div,.hud,.end li{overflow-wrap:break-word}.ar b{display:block;font:700 clamp(23px,3vw,34px)/1.1 var(--h);color:var(--pink);margin-bottom:5px}
 @media(max-width:899px){.ar #crest{order:-1}}@media(max-width:480px){.ar{gap:10px}.ar div{padding:14px 12px;font-size:15px;align-self:stretch}}@media(max-width:350px){.ar{grid-template-columns:minmax(0,1fr)}}
 @media(min-width:900px){.ar{grid-template-columns:minmax(215px,1fr) minmax(0,520px) minmax(215px,1fr);grid-template-rows:1fr 1fr;gap:24px 34px}#crest{grid-column:2;grid-row:1/3}.ar .r{grid-column:3}.ar .l{grid-column:1}.ar .a{grid-row:1;align-self:center}.ar .z{grid-row:2;align-self:center}}
 </style>
@@ -149,8 +149,17 @@ dialog h2{font-size:28px;padding-right:44px}dialog p{margin:12px 0 20px;color:#d
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,160%);background:#fff;color:var(--ink);font-weight:700;border-radius:14px;padding:14px 20px;width:max-content;max-width:calc(100vw - 32px);transition:transform .4s;z-index:20;visibility:hidden}#toast.on{transform:translate(-50%,0);visibility:visible}
 .cf{position:fixed;width:10px;height:14px;z-index:30;pointer-events:none}
 </style>
-<section class="end"><div class="in"><div><h2>В городе есть место для тебя</h2><p>Пройди диагностику «IT-компас», и на карте появится твой герой. Район подскажут твои сильные стороны: можно поселиться рядом с друзьями или открыть новый район.</p><button class="btn" data-join="">Добавить своего героя</button></div>
+<section class="end"><div class="in"><div><h2>В городе есть место для тебя</h2><p>Пройди диагностику «IT-компас», и на карте <span class="cn">4А</span> появится твой герой. Район подскажут твои сильные стороны: можно поселиться рядом с друзьями или открыть новый район.</p><button class="btn" data-join="">Добавить своего героя</button></div>
 <div><h3>Родителям об «IT-компасе»</h3><ul><li>Онлайн-встреча ребенка с методистом, 60 минут, вы рядом</li><li>Ребенок выполняет практические задания, методист отмечает его сильные стороны</li><li>После встречи вы получаете персональный отчет: способности, подходящие направления, советы по предметам и кружкам</li><li>Участие для учеников школы бесплатное</li></ul><a class="btn" id="more" target="_blank" rel="noopener" style="margin-top:22px">Подробнее и запись</a></div></div></section>
+
+<style>
+.own{background:var(--deep);padding-block:52px 60px}.own .in{display:grid;gap:30px;grid-template-columns:minmax(0,1fr);align-items:center}
+.own h2{font-size:clamp(26px,3.8vw,40px)}.own p{margin:14px 0 24px;max-width:54ch;color:#d9e9ff}
+#five{display:flex;justify-content:center;align-items:flex-end;border-bottom:4px solid var(--line)}#five img{flex:1 1 0;width:0;max-width:130px;height:clamp(84px,12vw,140px);object-fit:contain;object-position:bottom}
+@media(max-width:480px){.own{padding-block:40px 48px}.own .btn{width:100%}}
+@media(min-width:860px){.own .in{grid-template-columns:1.1fr 1fr;gap:48px}}
+</style>
+<section class="own"><div class="in"><div><h2>Хотите такую карту для своего класса?</h2><p>Карта-город составляется для класса, в котором набралось 5 или больше жителей. Жителем становится каждый, кто прошел диагностику «IT-компас».</p><a class="btn" id="own" target="_blank" rel="noopener">Записаться на «IT-компас»</a></div><div id="five"></div></div></section>
 
 <dialog id="dlg" aria-labelledby="dh"><button id="x" aria-label="Закрыть"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M3 3l14 14M17 3L3 17"/></svg></button>
 <div id="pals"></div><h2 id="dh">Позови родителя</h2><p id="dp"></p>
@@ -277,7 +286,7 @@ function meet(i,scroll){const p=P[i];if(met==i&&!scroll)return home();open(p.hom
 // Окно «Позови родителя»
 const link=c=>{const u=new URL(CITY.signup);for(const[k,v]of Object.entries({...CITY.utm,utm_content:c}))u.searchParams.set(k,v);return u.href};
 const msg=()=>`Мама, папа, привет! Наш ${CITY.className} строит свой город на карте. Чтобы там появился мой герой, нужно пройти диагностику способностей «IT-компас». Это встреча на 60 минут вместе с родителем. Запишите меня по ссылке: ${link('from_child')}`;
-$('#more').href=link('parents_block');
+$('#more').href=link('parents_block');$('#own').href=link('new_class');$('#five').innerHTML=[0,1,4,5,6].map(i=>P[i]?img(P[i]):'').join('');
 $('#pals').innerHTML=P.slice(0,6).map(img).join('');
 function join(k){const a=AREAS[k];$('#dp').textContent=(a?.empty?`${a.name} ждет первого жителя. `:a?`${a.name} рад новым соседям. `:'')+'Где именно поселится твой герой, покажет диагностика «IT-компас». Записать на нее может только взрослый.';
  $('#go').href=link('parent');$('#ok').textContent='';$('#txt').hidden=true;$('#dlg').showModal()}
@@ -320,7 +329,7 @@ document.addEventListener('click',e=>{
  const t=e.target.closest('[data-join],[data-p],[data-c],[data-a],#back,#out');if(!t)return;
  if('join'in t.dataset)join(t.dataset.join);else if(t.dataset.p)meet(+t.dataset.p);else if(t.dataset.c)meet(+t.dataset.c,1);else if(t.dataset.a&&!$(`.tag.sel[data-a=${t.dataset.a}]`))open(t.dataset.a);else home()});
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&!$('#dlg').open)home()});
-// Предлоги и союзы не остаются в конце строки
-function bind(root){const w=document.createTreeWalker(root,4);while(w.nextNode()){const n=w.currentNode;if(!/SCRIPT|STYLE/.test(n.parentNode.nodeName))n.data=n.data.replace(/(^|[\s«(\u00a0])([А-Яа-яЁё]{1,2}|для|под|над|при|без|что|как|или|все|еще) (?=\S)/g,'$1$2\u00a0').replace(/(\d) (?=\S)/g,'$1\u00a0')}}
+// Предлоги и союзы не остаются в конце строки (замена идет дважды, чтобы сработать на «и на карте»)
+function bind(root){const w=document.createTreeWalker(root,4);while(w.nextNode()){const n=w.currentNode;if(!/SCRIPT|STYLE/.test(n.parentNode.nodeName))n.data=n.data.replace(/(^|[\s«(\u00a0])([А-Яа-яЁё]{1,2}|для|под|над|при|без|что|как|или|все|еще) (?=\S)/g,'$1$2\u00a0').replace(/(^|[\s«(\u00a0])([А-Яа-яЁё]{1,2}|для|под|над|при|без|что|как|или|все|еще) (?=\S)/g,'$1$2\u00a0').replace(/(\d) (?=\S)/g,'$1\u00a0')}}
 home();bind(document.body);
 }</script></body></html>
