@@ -691,6 +691,10 @@
     const suffix = campaign ? campaign[2].toUpperCase() : 'SCHWB';
     const source = (schoolId || '0') + '_' + suffix;
     const utmContent = suffix === 'SCHITWB' ? 'ITLesson' : 'ITcompas';
+    // Метка кампании из ссылки (например, karta4a + from_child). Без utm_campaign ничего не меняется.
+    const urlTag = (name) => (new URLSearchParams(location.search).get(name) || '').replace(/[^\w-]/g, '').slice(0, 40);
+    const utmCampaign = urlTag('utm_campaign');
+    const campaignMark = utmCampaign ? '_' + [utmCampaign, urlTag('utm_content')].filter(Boolean).join('_') : '';
 
     class DCLogic { constructor(props) { this.props = props; this.state = {}; } setState(p) { Object.assign(this.state, p); scheduleRender(); } }
 
@@ -831,8 +835,9 @@
                 UTM_SOURCE: source,
                 UTM_MEDIUM: 'CPL',
                 UTM_CONTENT: utmContent,
+                ...(utmCampaign && { UTM_CAMPAIGN: utmCampaign }),
                 UF_CRM_1687952437: 'Неизвестная школа бесплатный урок + диагностика IT-компас. Ребенок также выполнит практические задания, а методист покажет, в чем его сильная сторона: логика, визуальное мышление или что-то другое. По итогам вы получите персональный отчет «IT-компас» о способностях вашего ребенка (в PDF, 15-20 страниц).',
-                UF_CRM_1677064390: source + '_CPL_' + utmContent,
+                UF_CRM_1677064390: source + '_CPL_' + utmContent + campaignMark,
                 UF_CRM_1676903609284: 272,
                 UF_CRM_1676903541203: '',
                 UF_CRM_1683543049598: '',
@@ -851,6 +856,7 @@
                 body: JSON.stringify(payload)
               });
               if (!response.ok) throw new Error('HTTP ' + response.status);
+              try { ym(115280779, 'reachGoal', 'zayavka_school'); } catch (e) { }
               const result = await response.json().catch(() => null);
               const dealId = Number(result?.dealId);
               this.setState({
